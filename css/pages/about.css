@@ -1,0 +1,13 @@
+.about-content { max-width: 800px; margin: 10vh auto; font-size: 1.2rem; line-height: 1.6; }
+.scramble-text { color: var(--color-acid); }
+
+.giant-link-container { height: 40vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.giant-link {
+    font-family: var(--font-heading); font-size: 5rem;
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.giant-link:hover {
+    font-size: 20rem; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    background: var(--color-acid); color: var(--color-void);
+    display: flex; align-items: center; justify-content: center; z-index: var(--z-nav);
+}

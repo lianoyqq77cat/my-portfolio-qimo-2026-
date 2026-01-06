@@ -1,0 +1,9 @@
+body.lookbook-page { overflow: hidden; } /* 禁止滚动 */
+.drag-item {
+    position: absolute; width: 250px; padding: 10px;
+    background: var(--color-void); border: 1px solid var(--color-raw);
+    cursor: grab; user-select: none; transition: transform 0.1s;
+}
+.drag-item:active { cursor: grabbing; border-color: var(--color-acid); }
+.drag-item img { pointer-events: none; filter: grayscale(1); transition: filter 0.3s; }
+.drag-item:hover img { filter: grayscale(0); }
